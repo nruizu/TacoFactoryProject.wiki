@@ -15,13 +15,12 @@
 * Las variables deben estar escritas usando Cammel Case.
 
 # Aplicación
-**aa**
-**Ejemplo nombres de directorio:** 
-taco_factory.py, taco_factory_project, urls.py.
 
-** Ejemplo nombres de funciones: ** platos_view(), form().
+**Ejemplo nombres de directorio:** taco_factory.py, taco_factory_project, urls.py.
 
-** Ejemplo nombre de clases: ** Plato, MedioPago.
+**Ejemplo nombres de funciones:** platos_view(), form().
 
-** Ejemplo nombre de variables: ** contador, usuarioFinal.
+**Ejemplo nombre de clases:** Plato, MedioPago.
+
+**Ejemplo nombre de variables:** contador, usuarioFinal.
 
