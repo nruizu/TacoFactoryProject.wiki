@@ -6,5 +6,5 @@ Por otro lado, los empleados que administran la app pueden mantener todo bajo co
 
 
 [Entrega 1](Entrega 1)
-[Guia de estilos de programación](Guia de estilos de programación)
+[Guía de estilo de programación](Guía de estilo de programación)
 [Reglas de programación](Reglas de programación)
