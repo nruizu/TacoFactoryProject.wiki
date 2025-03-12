@@ -18,8 +18,6 @@
 
 * Si se usa una vista basada en funciones, siempre debe recibir request y devolver HttpResponse.
 
-* Todas las vistas que devuelvan templates deben pasar el contexto correctamente con context_object_name.
-
 * Si una vista maneja formularios, se debe usar ModelForm y validaciones en form_valid().
 
 # Rutas
