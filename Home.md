@@ -6,5 +6,5 @@ Por otro lado, los empleados que administran la app pueden mantener todo bajo co
 
 
 [Entregable 1](Entregable_1)
-[Guía de estilo de programación](Guía de estilo de programación)
-[Reglas de programación](Reglas de programación)
+[Guía de estilo de programación](Guía_de_estilo _de_programación)
+[Reglas de programación](Reglas_de_programación)
