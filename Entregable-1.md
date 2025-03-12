@@ -9,3 +9,6 @@ Taco Factory app es una aplicación web desarrollada en Django que permite a los
 Taco Factory app está orientada para consumidores del restaurante dentro de la zona de cobertura o para personas que simplemente quieran consultar el menú antes de ir a la ubicación física del mismo. También está orientada a empleados que ejerzan el rol de administrador en la aplicación permitiendo llevar el control de los productos que se ofrecen de manera remota e instantánea. 
 
 Esta aplicación proporciona una accesibilidad a la información del restaurante que anteriormente requería estar de manera presencial en el establecimiento para acceder a ésta. Además, añade la opción de realizar el pedido, lo que permite aumentar el alcance a los servicios del restaurante. Finalmente permite la modificación más simplificada de los platos y bebidas ofrecidas por el restaurante, permitiendo al restaurante mantener siempre el menú actualizado de una manera más sencilla tanto para los empleados como para los clientes.
+
+
+[Home](Home)
