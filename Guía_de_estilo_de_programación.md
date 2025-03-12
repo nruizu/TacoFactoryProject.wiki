@@ -15,8 +15,8 @@
 * Las variables deben estar escritas usando Cammel Case.
 
 # Aplicación
-
-** Ejemplo nombres de directorio: ** 
+**aa**
+**Ejemplo nombres de directorio:** 
 taco_factory.py, taco_factory_project, urls.py.
 
 ** Ejemplo nombres de funciones: ** platos_view(), form().
