@@ -10,8 +10,17 @@
 
 * Las clases deben comenzar con una letra mayúscula.
 
-* Si las clases están compuestas por más de una palabra, éstas no deben tener espacios y cada palabra debe iniciar con una letra maypuscula.
+* Si las clases están compuestas por más de una palabra, éstas no deben tener espacios y cada palabra debe iniciar con una letra mayúscula.
 
 * Las variables deben estar escritas usando Cammel Case.
 
 # Aplicación
+
+** Ejemplo nombres de directorio:** taco_factory.py, taco_factory_project, urls.py.
+
+** Ejemplo nombres de funciones:** platos_view(), form().
+
+** Ejemplo nombre de clases:** Plato, MedioPago.
+
+** Ejmplo nombre de variables:** contador, usuarioFinal.
+
