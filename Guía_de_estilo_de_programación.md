@@ -16,7 +16,8 @@
 
 # Aplicación
 
-** Ejemplo nombres de directorio: ** taco_factory.py, taco_factory_project, urls.py.
+** Ejemplo nombres de directorio: ** 
+taco_factory.py, taco_factory_project, urls.py.
 
 ** Ejemplo nombres de funciones: ** platos_view(), form().
 
