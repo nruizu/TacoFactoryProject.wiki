@@ -1,6 +1,6 @@
 # 1. Logo
 
-![Taco_Factory_logo](https://github.com/user-attachments/assets/fd2d4066-c17c-4d3d-a892-f2799567fe23)
+![logo_taco_factory](https://github.com/user-attachments/assets/5b4e2db5-9193-4998-ab38-08d0a1e008f4)
 
 # 2. Modelo verbal
 
