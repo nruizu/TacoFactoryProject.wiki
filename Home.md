@@ -5,6 +5,6 @@ Taco Factory app es una aplicación web fácil de usar creada para los amantes d
 Por otro lado, los empleados que administran la app pueden mantener todo bajo control: agregar nuevos platos, actualizar bebidas o modificar precios desde cualquier lugar. Esto hace que el menú esté siempre al día de forma sencilla, beneficiando tanto al restaurante como a los clientes. Con esta app, Taco Factory lleva su comida y servicios más cerca de todos, combinando comodidad y accesibilidad.
 
 
-[Entregable 1](Entregable 1.md)
+[Entregable 1](Entregable_1)
 [Guía de estilo de programación](Guía de estilo de programación)
 [Reglas de programación](Reglas de programación)
