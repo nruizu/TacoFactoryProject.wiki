@@ -10,5 +10,3 @@ Taco Factory app está orientada para consumidores del restaurante dentro de la 
 
 Esta aplicación proporciona una accesibilidad a la información del restaurante que anteriormente requería estar de manera presencial en el establecimiento para acceder a ésta. Además, añade la opción de realizar el pedido, lo que permite aumentar el alcance a los servicios del restaurante. Finalmente permite la modificación más simplificada de los platos y bebidas ofrecidas por el restaurante, permitiendo al restaurante mantener siempre el menú actualizado de una manera más sencilla tanto para los empleados como para los clientes.
 
-
-[Home](Home)
