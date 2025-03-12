@@ -22,7 +22,7 @@
 
 * A la hora de escribir código tener en mente el principio DRY (Don't Repeat Yourself), que implica no repetir implementaciones que podrían ser reutilizadas.
 
-* No exagerar en la implementación de estos principios, ya que el principal objetivo es el principio ETC (Easy To Change), y abusar de estos principios puede perjudicar el ETC.
+* No exagerar en la implementación de estos principios, ya que el principal objetivo es el principio ETC (Easy To Change), y abusar de estos principios puede perjudicar este objetivo.
 
 # Aplicación
 
