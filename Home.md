@@ -8,6 +8,8 @@ Por otro lado, los empleados que administran la app pueden mantener todo bajo co
 
 * [Entregable 1](Entregable_1)
 
+* [Funcionalidades interesantes] (Funcionalidades_interesantes)
+
 * [Guía de estilo de programación](Guía_de_estilo_de_programación)
 
 * [Reglas de programación](Reglas_de_programación)
