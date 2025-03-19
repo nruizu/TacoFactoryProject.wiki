@@ -7,5 +7,5 @@ Filtro por comida o bebida donde únicamente se muestren los productos deseados 
 # 3. Descarga de la orden
 Permitir una descarga de la orden como un tipo de factura que le permita al usuario llevar registro de sus compras
 
-# 4. Vista de los productos más vendidos
-Una vista que le permita al usuario saber cuales son los productos más deseados por los otros usuarios como una guía para su compra
+# 4. Permitirle al usuario ver el subtotal
+Desde el carrito, permitirle al usuario ver el subtotal de los productos que ha agregado en el carrito hasta el momento
